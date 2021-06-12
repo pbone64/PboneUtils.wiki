@@ -1,4 +1,4 @@
-Welcome to the PboneUtils wiki! This wiki contains info on this mod's API for other developers.
+Welcome to the PboneUtils wiki! This wiki contains info on this mod's API for other developers. The best place to request API features is the [https://forums.terraria.org/index.php?threads/pbones-utilities.105537/ Forum] or [https://discord.gg/gK676xCv3q Discord].
 
 == Mod.Call Information ==
 * [[Mod.Call Info#Mysterious Trader|Mysterious Trader Interface]]
