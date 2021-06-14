@@ -1,4 +1,5 @@
 Version 1.1.1 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Reworked magnets
 -- Deluxe treasure magnet is the same
@@ -27,6 +28,7 @@ API (for mod developers)
 - Added a Mod.Call message to add an item to the mysterious trader's pool. 
 
 Version 1.1.0 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Petrified Safe now generates again
 - Added an infinte mana item
@@ -51,6 +53,7 @@ Bugs
 - Fixed a bug that caused portable storages to straight up not work
 
 Version 1.0.4 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Endless liquid tools are no longer fished, they're all crafted
 
@@ -64,6 +67,7 @@ Misc
 - Actually made the buff toggling UI move to the side if Fargos' is enabled
 
 Version 1.0.3 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Green Scheme now sells for 10 silver, not 60 gold
 - Green Scheme now replants harvested herbs
@@ -83,6 +87,7 @@ Bugs
 - Green Scheme now checks the right config option
 
 Version 1.0.2 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Added the Green Scheme, to help you with harvesting herbs
 - Added the Shadow Pearl, a crafting station which functions as a demon altar
@@ -104,10 +109,12 @@ Bugs
 - Remembered to include source and PDB when compiling the mod, which basically gives more detailed error messages and lets you extract it's source code
 
 Version 1.0.1 Changes ------------------------------------------------------------------------------------------
+
 Misc
 - Linked to GitHub
 
 Version 1.0.0 Changes ------------------------------------------------------------------------------------------
+
 Items
 - Added Bottomless Honey and Lava bucket
 - Added Super Sweet sponge and Heat Absorbent Sponge
